@@ -1,10 +1,10 @@
 'use client'
+import DriverLink from './DriverLink'
 import {useRef,useState} from 'react'
-import {Printer,Headset,MonitorUp,ShieldCheck,ScanLine,Network,FileWarning,Download,BookOpen,ChevronDown,X,Copy,MousePointer2,MessageCircleMore,Check} from 'lucide-react'
+import {Printer,Headset,MonitorUp,ShieldCheck,ScanLine,Network,FileWarning,Download,ChevronDown,X,Copy,MousePointer2,MessageCircleMore,Check} from 'lucide-react'
 
 const portal='https://helpu.kr/'
 const guide='https://helpu.co.kr/how/simple.html'
-const samsung='https://www.samsung.com/sec/support/model/SL-X5230NR/'
 const issues=[
  [Printer,'인쇄가 안 돼요','보낸 문서가 안 나올 때',['복합기 화면에서 용지와 토너, 오류 메시지를 확인하세요.','Windows 설정에서 프린터 및 스캐너를 검색하고 사용 중인 복합기를 선택하세요.','인쇄 대기열을 열어 멈춘 본인 작업을 취소하고, 올바른 프린터를 선택해 한 장만 다시 인쇄하세요.']],
  [ScanLine,'스캔이 안 돼요','파일이 저장되지 않을 때',['원본을 올리고 복사 한 장이 되는지 확인하세요.','PC 스캔은 스캔 프로그램에서 해당 복합기가 선택됐는지 확인하세요.','폴더 전송은 대상 PC가 켜져 있는지, 저장 폴더가 이동했는지 확인하세요. 오류 문구를 상담원에게 알려주세요.']],
@@ -51,12 +51,12 @@ export default function Home(){
  return <>
  <header><div className="wrap bar">
  <a href="#" className="logo"><i><Printer/></i>프린트케어</a>
- <nav><a href="/setup">납품 후 설정</a><a href="#learn">사용법</a><a href="/compare">모델 비교</a><a href="#help">문제 해결</a><a href="#files">다운로드</a></nav>
+ <nav><a href="/setup">납품 후 설정</a><a href="#learn">사용법</a><a href="/compare">복합기 비교</a><a href="#help">문제 해결</a><a href="#files">다운로드</a></nav>
  <button className="agent" onClick={()=>show(5)}><Headset/>상담원용</button>
  </div></header>
  <main className="wrap">
  <section id="remote">
- <div className="intro"><span className="badge">삼성 컬러 복합기 · SL-X5230NR</span>
+ <div className="intro"><span className="badge">삼성 복합기 기술지원</span>
  <h1>복합기 사용 안내</h1>
  <p>처음이라면 아래에서 인쇄, 복사, 스캔을 골라 보세요. <br/>상담원과 통화 중이라면 PC에서 원격지원을 시작하세요.</p>
  <button className="primary" onClick={()=>show(4)}><MonitorUp/>원격지원 시작하기</button>
@@ -67,9 +67,10 @@ export default function Home(){
  <Beginner show={show}/>
  <section id="help"><h2>어떤 문제가 있으신가요?</h2>
  <div className="grid">{issues.map(([Icon,title,sub],i)=><button key={title} onClick={()=>show(i)}><i><Icon/></i><strong>{title}</strong><span>{sub}</span></button>)}</div></section>
- <a className="lineup" href="/compare"><Printer/><div><strong>다른 삼성 복합기도 궁금하세요?</strong><span>흑백 2종과 컬러 5종의 용지 크기, 속도, 가격을 비교해 보세요.</span></div><b>7종 비교하기</b></a>
- <section id="files"><h2>SL-X5230NR 프로그램과 사용 설명서</h2>
- <div className="files">{[[Download,'인쇄·스캔 프로그램','PC에 맞는 드라이버 찾기'],[BookOpen,'사용 설명서','복합기 사용법과 스캔 설정']].map(([Icon,title,sub])=><a key={title} href={samsung} target="_blank" rel="noreferrer"><Icon/><div><strong>{title}</strong><span>{sub}</span></div><em>삼성전자</em></a>)}</div></section>
+ <a className="lineup" href="/compare"><Printer/><div><strong>우리 사무실에는 어떤 복합기가 맞을까요?</strong><span>두 모델을 골라 가격과 인쇄 속도, 용지 크기를 비교해 보세요.</span></div><b>7종 비교하기</b></a>
+ <section id="files"><h2>삼성 복합기 다운로드 자료실</h2>
+ <DriverLink/>
+ </section>
  <section id="faq"><h2>자주 묻는 질문</h2>{faq.map(([q,a])=><details key={q}><summary>{q}<ChevronDown/></summary><p>{a}</p></details>)}</section>
  </main>
  <footer>프린트케어는 삼성전자와 별도로 운영되는 복합기 기술지원 페이지입니다.</footer>

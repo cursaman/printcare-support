@@ -90,6 +90,9 @@ section{margin:34px 0}h2{font-size:22px;margin-bottom:16px}.grid,.files{gap:10px
 .lineup svg{color:var(--blue);width:32px;height:32px}
 .lineup span{display:block;margin-top:6px;color:#50607a;line-height:1.45}
 .lineup b{margin-left:auto;color:var(--blue)}
+.lineup.driverLink{margin:22px 0;color:#15223c;text-decoration:none;border:1px solid #cbdffd;background:#f2f7ff}
+.driverLink div{flex:1 1 360px}
+.driverLink b{white-space:nowrap}
 .lineup:hover b,.models a{text-decoration:underline;text-underline-offset:4px}
 .models h1{font-size:clamp(30px,4vw,46px)}
 .models section{margin:38px 0}
@@ -132,4 +135,36 @@ section{margin:34px 0}h2{font-size:22px;margin-bottom:16px}.grid,.files{gap:10px
 nav{font-size:14px}.models section{margin:26px 0}.compare tbody{grid-template-columns:1fr}
 .filters b{width:100%}.filters button{padding:10px;font-size:14px}.filterBox{padding:16px}
 .filters+.filters{margin-top:18px}.models p{font-size:16px}.lineup{padding:20px}.lineup b{margin-left:0}
+}
+
+.modelList summary{justify-content:start;gap:10px;padding:14px 0;color:#174eda}
+.modelList summary:before{content:"+"}
+.modelList[open] summary:before{content:"−"}
+.modelList div{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding-bottom:16px}
+.modelList strong{font-size:16px;margin-right:8px}
+.modelList a{padding:10px 12px;background:#eef4ff;color:#174eda;font-weight:600;border-radius:8px}
+.modelList a:hover{text-decoration:underline}
+.compare th a{display:block;white-space:nowrap;margin-top:5px}
+@media(max-width:720px){.modelList strong{width:100%}.modelList summary{font-size:16px}}
+.pairBox{border:1px solid #dce5f2;border-radius:18px;overflow:hidden}
+.pickModels{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:22px}
+.pickModels label{position:relative;min-width:0;font-weight:650}
+.pickModels select{appearance:none;width:100%;background:white;color:#15223c;font:inherit;font-size:19px;padding:14px 38px 14px 14px;border:1px solid #aebfd9;border-radius:10px;margin-top:8px;cursor:pointer}
+.pickModels svg{position:absolute;right:12px;bottom:14px;pointer-events:none}
+.delta{padding:16px 22px;background:#ebf3ff}
+.delta p{color:#213f75}.delta b{color:#134bbd}
+.pair table{border-collapse:collapse;table-layout:fixed;width:100%;font-variant-numeric:tabular-nums}
+.pair th,.pair td{text-align:center;border-bottom:1px solid #e4eaf2;padding:13px 8px;line-height:1.5}
+.pair th:first-child{text-align:left;width:24%;padding-left:20px}
+.pair tbody tr:last-child>*{border:none}
+.buyQuestions summary{font-size:17px}
+@media(max-width:720px){
+.pickModels{gap:8px;padding:12px}
+.pickModels select{padding:12px 20px 12px 6px;font-size:14px}
+.pickModels svg{right:4px;bottom:13px;width:16px;height:16px}
+.delta{padding:12px}
+.pair th,.pair td,.pickModels label{font-size:14px;padding:10px 2px;overflow-wrap:anywhere}
+.pickModels label{padding:0}
+.pair th:first-child{padding-left:6px;width:21%}
+.pair thead th{font-size:13px}
 }

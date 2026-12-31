@@ -1,5 +1,6 @@
 import {Printer} from 'lucide-react'
 import Checklist from './Checklist'
+import DriverLink from '../DriverLink'
 import './setup.css'
 
 export const metadata={title:'SL-X5230NR 납품 후 설정 | 프린트케어'}
@@ -14,6 +15,7 @@ export default function Setup(){
       <span className="badge">삼성 SL-X5230NR · Windows 10 / 11 64비트</span>
       <h1>납품 후 복합기 설정</h1>
       <p>복합기 한 대를 사무실 네트워크에 연결하고, 사용할 PC마다 인쇄와 스캔을 확인하세요. 다른 모델은 해당 모델의 드라이버와 설명서를 사용하세요.</p>
+      <DriverLink/>
       <Checklist/>
       <section><h2>어디에서 막혔나요?</h2>
         {[
@@ -24,7 +26,7 @@ export default function Setup(){
           ['스캔은 됐는데 파일을 못 찾겠어요','Smart Scan은 기본 탭의 다운로드 폴더, SFTP·FTP는 PC 수신 프로그램에서 지정한 저장 위치를 여세요. 날짜순으로 정렬해 방금 만든 PDF를 확인하세요.']
         ].map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}
       </section>
-      <p className="refs">추가 자료　<a href="https://www.samsung.com/sec/support/model/SL-X5230NR/" target="_blank" rel="noreferrer">삼성전자 모델별 매뉴얼과 다운로드</a> · <a href="https://support.microsoft.com/ko-kr/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows" target="_blank" rel="noreferrer">Windows 프린터 문제 해결</a></p>
+      <p className="refs">추가 자료　<a href="https://www.samsung.com/sec/support/model/SL-X5230NR/" target="_blank" rel="noreferrer">SL-X5230NR 매뉴얼과 다운로드</a> · <a href="https://support.microsoft.com/ko-kr/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows" target="_blank" rel="noreferrer">Windows 프린터 문제 해결</a></p>
     </main>
   </>
 }
