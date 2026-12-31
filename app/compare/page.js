@@ -2,7 +2,7 @@ import Compare from './Compare'
 import DriverLink from '../DriverLink'
 import {Printer,FileText} from 'lucide-react'
 
-export const metadata = {title:'삼성 레이저 복합기 7종 비교 | 프린트케어'}
+export const metadata = {title:'삼성 레이저 복합기 7종 비교 | 베스트시스템'}
 
 export default function Page(){
   return <>

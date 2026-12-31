@@ -3,7 +3,7 @@ import Checklist from './Checklist'
 import DriverLink from '../DriverLink'
 import './setup.css'
 
-export const metadata={title:'SL-X5230NR 납품 후 설정 | 프린트케어'}
+export const metadata={title:'SL-X5230NR 납품 후 설정 | 베스트시스템'}
 
 export default function Setup(){
   return <>

@@ -180,3 +180,24 @@ nav{font-size:14px}.models section{margin:26px 0}.compare tbody{grid-template-co
 #faq details{scroll-margin-top:16px}
 @media(max-width:960px){.choices{grid-template-columns:1fr 1fr}}
 @media(max-width:720px){.faxOptions{padding:12px 14px 0}.faxOptions button{flex:1;padding:10px 4px;font-size:14px}.faxSource{padding:0 16px 18px}}
+.findIssue,.callNote>div,.answer>div{display:flex;align-items:center;gap:14px}
+.findIssue{border:1px solid #b8c9e0;border-radius:15px;padding:0 16px;margin-bottom:20px;color:#416398}
+.findIssue:focus-within{outline:2px solid #245df5}
+.findIssue input,.callNote input,.callNote textarea{font:inherit;color:#15223c;min-width:0;width:100%;background:white}
+.findIssue input{outline:none;border:0;padding:18px 0;font-size:17px}
+.findIssue svg{flex:none}
+#help .grid{margin-bottom:20px}
+.resultCount{padding:12px 0;color:#2451b5}
+.answer>div{flex-wrap:wrap;padding-bottom:20px}
+.answer a{color:#154fd7;text-decoration:underline;text-underline-offset:4px}
+#call{background:#f2f6ff;border:1px solid #dee7fa;margin-top:22px;border-radius:16px;padding:0 22px;scroll-margin-top:18px}
+#call summary{justify-content:start;color:#174eda}
+#call summary svg:last-child{margin-left:auto}
+#call[open] summary svg:first-child{transform:none}
+.callNote{padding-bottom:22px}
+.callNote label{display:block;font-weight:600;margin:12px 0}
+.callNote input,.callNote textarea{display:block;padding:12px;border:1px solid #c6d2e5;border-radius:9px;margin-top:7px;font-weight:400;resize:vertical}
+.callNote .primary{font-size:16px;margin:6px 0;padding:14px 18px;width:auto}
+.callNote .primary:disabled{background:#657998;box-shadow:none;cursor:default}
+.callNote button:last-child{background:none;color:#3d5176;text-decoration:underline}
+@media(max-width:720px){.findIssue{padding:0 10px;gap:7px}.findIssue input{font-size:16px}#call{padding:0 12px}#call summary{gap:8px}.callNote>div{flex-wrap:wrap}}

@@ -1,4 +1,5 @@
 'use client'
+import Help from './Help'
 import DriverLink from './DriverLink'
 import {useRef,useState} from 'react'
 import {Printer,PhoneCall,Headset,MonitorUp,ShieldCheck,ScanLine,Network,FileWarning,Download,ChevronDown,X,Copy,MousePointer2,MessageCircleMore,Check} from 'lucide-react'
@@ -95,15 +96,14 @@ export default function Home(){
  </section>
  <a className="lineup setupLink" href="/setup"><Download/><div><strong>새 복합기를 설치하셨나요?</strong><span>PC 연결부터 프린터 드라이버 설치, 스캔 폴더 설정까지 순서대로 확인하세요.</span></div><b>납품 후 설정 시작</b></a>
  <Beginner show={show}/>
- <section id="help"><h2>어떤 문제가 있으신가요?</h2>
- <div className="grid">{issues.map(([Icon,title,sub],i)=><button key={title} onClick={()=>show(i)}><i><Icon/></i><strong>{title}</strong><span>{sub}</span></button>)}</div></section>
+ <Help issues={issues} faq={faq} show={show}/>
  <a className="lineup" href="/compare"><Printer/><div><strong>우리 사무실에는 어떤 복합기가 맞을까요?</strong><span>두 모델을 골라 가격과 인쇄 속도, 용지 크기를 비교해 보세요.</span></div><b>7종 비교하기</b></a>
  <section id="files"><h2>삼성 복합기 다운로드 자료실</h2>
  <DriverLink/>
  </section>
  <section id="faq"><h2>자주 묻는 질문</h2>{faq.map(([q,a],i)=><details id={["fax-help","fax-send","fax-receive"][i]} key={q}><summary>{q}<ChevronDown/></summary><p>{a}</p></details>)}</section>
  </main>
- <footer>프린트케어는 삼성전자와 별도로 운영되는 복합기 기술지원 페이지입니다.</footer>
+ <footer>베스트시스템은 삼성전자와 별도로 운영되는 복합기 기술지원 페이지입니다.</footer>
  <dialog ref={dialog} aria-labelledby="title"><button className="close" aria-label="닫기" onClick={()=>dialog.current.close()}><X/></button>
  <h2 id="title">{mode===4?'헬프유 원격지원 받기':mode===5?'헬프유 상담원 안내':mode===6?'복사가 안 될 때':issues[mode][1]}</h2>
  <ol>{(mode===4?receiving:mode===5?giving:mode===6?copyHelp:issues[mode][3]).map(s=><li key={s}>{s}</li>)}</ol>
