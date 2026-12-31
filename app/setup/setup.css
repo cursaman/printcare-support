@@ -1,0 +1,35 @@
+﻿.setup{max-width:850px;padding:38px 0 60px}
+.setup h1{font-size:clamp(30px,4vw,46px)}
+.setup p,.setup label span span{font-size:17px;line-height:1.7;color:#42536f}
+.meter{border-radius:18px;background:#f0f5ff;margin:28px 0;padding:22px}
+.meter div,.pick,.resource,.meter button{display:flex;align-items:center;gap:10px}
+.meter div{flex-wrap:wrap}
+.meter strong{margin-right:auto;font-size:18px}
+.meter button,.pick button{background:white;border-radius:10px;border:1px solid #c4d4ed;font-weight:600;padding:10px 14px}
+.meter button:disabled{color:#66748a;cursor:default}
+.meter progress{display:block;width:100%;height:12px;margin:12px 0;accent-color:var(--blue)}
+.meter p,.setup .refs{font-size:15px}
+.setup label{display:flex;gap:16px;padding:20px 4px;cursor:pointer;border-top:1px solid var(--line)}
+.setup label:hover{background:#f8faff}
+.setup label input{width:22px;height:22px;accent-color:var(--blue);margin:1px 0;flex:none}
+.setup label span span{display:block;margin-top:5px}
+.setup label input:checked+span strong{color:#087764}
+.setup summary{justify-content:start;gap:12px;color:#194ecc}
+.setup summary:before{content:"+"}
+.setup details[open] summary:before{content:"−"}
+.pick{margin:18px 0}
+.pick button{flex:1;justify-content:center}
+.pick button[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}
+.resource,.setup .refs a{color:#174eda;text-decoration:underline;text-underline-offset:4px}
+.resource{margin:0 0 20px;font-weight:650}
+.address{line-height:1.65;border-left:4px solid #3275ef;background:#f0f6ff;padding:16px;margin-bottom:20px}
+@media(max-width:720px){.setup label span span,.setup p{font-size:16px}.meter{padding:14px}.meter strong{width:100%}.setup label{gap:12px}.setupLink{margin-top:-12px}}
+@media print{
+header,footer,.meter,.setup .resource,.setup details:not([open]),.pick button[aria-pressed=false],.setup section:last-of-type,.setup .refs{display:none}
+.setup{padding:0;width:100%;max-width:none}
+.setup h1{font-size:20pt}.setup h2{font-size:15pt;margin-bottom:8pt;break-after:avoid}
+.setup section{margin:14pt 0}.setup label{break-inside:avoid;padding:6pt 0}
+.setup label span span,.setup p,.address{font-size:10pt;line-height:1.42}
+.setup strong{font-size:12pt}.pick button[aria-pressed=true]{background:white;color:black}
+.setup section:nth-of-type(3){break-before:page}
+}

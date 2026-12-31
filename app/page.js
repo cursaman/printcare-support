@@ -51,7 +51,7 @@ export default function Home(){
  return <>
  <header><div className="wrap bar">
  <a href="#" className="logo"><i><Printer/></i>프린트케어</a>
- <nav><a href="#learn">사용법</a><a href="/compare">모델 비교</a><a href="#help">문제 해결</a><a href="#files">다운로드</a><a href="#faq">자주 묻는 질문</a></nav>
+ <nav><a href="/setup">납품 후 설정</a><a href="#learn">사용법</a><a href="/compare">모델 비교</a><a href="#help">문제 해결</a><a href="#files">다운로드</a></nav>
  <button className="agent" onClick={()=>show(5)}><Headset/>상담원용</button>
  </div></header>
  <main className="wrap">
@@ -63,6 +63,7 @@ export default function Home(){
  <small><ShieldCheck/>신뢰하는 상담원의 인증번호만 입력하세요.</small></div>
  <div className="art"><img src="/printer.svg" alt=""/><i className="bubble"><MessageCircleMore/></i><i className="cursor"><MousePointer2/></i></div>
  </section>
+ <a className="lineup setupLink" href="/setup"><Download/><div><strong>새 복합기를 설치하셨나요?</strong><span>PC 연결부터 프린터 드라이버 설치, 스캔 폴더 설정까지 순서대로 확인하세요.</span></div><b>납품 후 설정 시작</b></a>
  <Beginner show={show}/>
  <section id="help"><h2>어떤 문제가 있으신가요?</h2>
  <div className="grid">{issues.map(([Icon,title,sub],i)=><button key={title} onClick={()=>show(i)}><i><Icon/></i><strong>{title}</strong><span>{sub}</span></button>)}</div></section>
