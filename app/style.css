@@ -66,3 +66,22 @@ nav{gap:18px}.grid{grid-template-columns:1fr 1fr}.files{grid-template-columns:1f
 #remote{margin-top:18px;border-radius:20px}.intro{padding:26px 20px}.art{width:34%;height:110px;top:12px;right:1%}.art i{display:none}h1{font-size:clamp(24px,7vw,36px);margin:12px 0 20px}.badge{font-size:13px}.intro p{font-size:16px}.primary{width:100%;margin-top:20px;padding:16px 8px}small{justify-content:center;font-size:13px}
 section{margin:34px 0}h2{font-size:22px;margin-bottom:16px}.grid,.files{gap:10px}.grid button,.files a{padding:16px 12px;border-radius:14px}strong,summary{font-size:16px}.grid span,.files span,em{font-size:13px}.files a{gap:10px}.grid i{width:40px;height:40px;margin-bottom:14px}dialog{padding:25px 20px}.close{top:20px;right:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.choices button{border:1px solid #dce3ee;padding:20px 24px;gap:16px;border-radius:16px;text-align:left}
+.choices button:hover{border-color:#7ea5ff}
+.choices button[aria-pressed=true]{color:#174eda;background:#edf4ff;border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.choices svg{width:30px;height:30px;flex:none}
+.choices span span{display:block;font-size:16px;margin-top:4px;color:#53637a}
+#steps{margin-top:16px;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+#steps ol{display:grid;grid-template-columns:repeat(3,1fr);padding:26px 0;margin:0;list-style:none;counter-reset:step}
+#steps li{margin:0;padding:0 26px;counter-increment:step}
+#steps li+li{border-left:1px solid var(--line)}
+#steps li:before{content:counter(step);display:inline-grid;place-items:center;background:#245df5;color:white;font-weight:700;border-radius:50%;width:26px;height:26px;margin-right:9px}
+#steps strong{font-size:18px;color:#182440}
+#steps p{font-size:16px;margin-top:8px}
+.tip{background:#f3f7fd;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 26px}
+.tip button{background:none;color:#174eda;flex:none;font-weight:700;text-decoration:underline;text-underline-offset:4px;min-height:36px}
+#steps .tip p{margin:0}
+@media(min-width:721px) and (max-width:1000px){.intro p{max-width:52%}.choices button{padding:16px;gap:10px}}
+@media(max-width:720px){.choices{gap:6px}.choices button{flex-direction:column;padding:14px 4px;text-align:center;gap:8px;border-radius:12px}.choices span span{font-size:14px;line-height:1.4}.choices svg{width:24px;height:24px}#steps ol{display:block;padding:0 18px}#steps li{padding:18px 0}#steps li+li{border-left:none;border-top:1px solid var(--line)}.tip{display:block;padding:14px 18px}.tip button{margin-top:6px}.badge{font-size:12px;padding:6px 8px}.intro p br{display:none}.intro p br:after{content:' '}}
