@@ -85,3 +85,49 @@ section{margin:34px 0}h2{font-size:22px;margin-bottom:16px}.grid,.files{gap:10px
 #steps .tip p{margin:0}
 @media(min-width:721px) and (max-width:1000px){.intro p{max-width:52%}.choices button{padding:16px;gap:10px}}
 @media(max-width:720px){.choices{gap:6px}.choices button{flex-direction:column;padding:14px 4px;text-align:center;gap:8px;border-radius:12px}.choices span span{font-size:14px;line-height:1.4}.choices svg{width:24px;height:24px}#steps ol{display:block;padding:0 18px}#steps li{padding:18px 0}#steps li+li{border-left:none;border-top:1px solid var(--line)}.tip{display:block;padding:14px 18px}.tip button{margin-top:6px}.badge{font-size:12px;padding:6px 8px}.intro p br{display:none}.intro p br:after{content:' '}}
+.lineup,.results,.filters{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.lineup{border-radius:18px;background:#edf4ff;padding:26px;gap:20px}
+.lineup svg{color:var(--blue);width:32px;height:32px}
+.lineup span{display:block;margin-top:6px;color:#50607a;line-height:1.45}
+.lineup b{margin-left:auto;color:var(--blue)}
+.lineup:hover b,.models a{text-decoration:underline;text-underline-offset:4px}
+.models h1{font-size:clamp(30px,4vw,46px)}
+.models section{margin:38px 0}
+.models a,.color{color:#174eda}
+.filterBox,.empty{background:#f3f7ff;padding:24px;border-radius:18px}
+.filters{gap:8px}
+.filters+.filters{margin-top:12px}
+.filters b{min-width:82px;font-size:16px}
+.filters button{border-radius:10px;padding:10px 15px;font-weight:600;border:1px solid #d6dfef}
+.filters button:hover{border-color:var(--blue)}
+.filters button[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}
+.filterBox p,.models .note{font-size:16px;margin:16px 0 0}
+.results{justify-content:space-between}
+.results h2{margin:0}
+.results .filters b{display:none}
+.compare{width:100%;border-collapse:collapse;margin-top:18px;text-align:left;line-height:1.5;font-variant-numeric:tabular-nums}
+.compare th,.compare td{padding:16px 12px;border-bottom:1px solid var(--line)}
+.compare thead{background:#eef4fc}
+.compare tr:hover{background:#f6faff}
+.compare small{display:block;font-weight:500;margin:4px 0 0}
+.compare th a{font-size:14px}
+.compare td:last-child,.compare thead th:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.compare td:nth-child(5){width:27%}
+.back{display:inline-block;margin:24px 0;font-weight:650}
+@media(max-width:960px){
+.compare,.compare tbody,.compare th,.compare td{display:block}
+.compare thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.compare tbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.compare tr{border:1px solid var(--line);border-radius:16px;padding:16px}
+.compare th{font-size:20px;padding:0 0 10px}
+.compare th small{display:inline;margin-left:8px}
+.compare th a{display:block}
+.compare td,.compare td:nth-child(5){display:flex;width:100%;justify-content:space-between;gap:8px;text-align:right;padding:9px 0;border:none}
+.compare td:before{content:attr(data-label);flex:none;font-weight:500;color:#52627b}
+.lineup{gap:12px}.lineup svg{display:none}
+}
+@media(max-width:720px){
+nav{font-size:14px}.models section{margin:26px 0}.compare tbody{grid-template-columns:1fr}
+.filters b{width:100%}.filters button{padding:10px;font-size:14px}.filterBox{padding:16px}
+.filters+.filters{margin-top:18px}.models p{font-size:16px}.lineup{padding:20px}.lineup b{margin-left:0}
+}

@@ -51,7 +51,7 @@ export default function Home(){
  return <>
  <header><div className="wrap bar">
  <a href="#" className="logo"><i><Printer/></i>프린트케어</a>
- <nav><a href="#learn">사용법</a><a href="#help">문제 해결</a><a href="#files">다운로드</a><a href="#faq">자주 묻는 질문</a></nav>
+ <nav><a href="#learn">사용법</a><a href="/compare">모델 비교</a><a href="#help">문제 해결</a><a href="#files">다운로드</a><a href="#faq">자주 묻는 질문</a></nav>
  <button className="agent" onClick={()=>show(5)}><Headset/>상담원용</button>
  </div></header>
  <main className="wrap">
@@ -66,7 +66,8 @@ export default function Home(){
  <Beginner show={show}/>
  <section id="help"><h2>어떤 문제가 있으신가요?</h2>
  <div className="grid">{issues.map(([Icon,title,sub],i)=><button key={title} onClick={()=>show(i)}><i><Icon/></i><strong>{title}</strong><span>{sub}</span></button>)}</div></section>
- <section id="files"><h2>프로그램 설치와 사용 설명서</h2>
+ <a className="lineup" href="/compare"><Printer/><div><strong>다른 삼성 복합기도 궁금하세요?</strong><span>흑백 2종과 컬러 5종의 용지 크기, 속도, 가격을 비교해 보세요.</span></div><b>7종 비교하기</b></a>
+ <section id="files"><h2>SL-X5230NR 프로그램과 사용 설명서</h2>
  <div className="files">{[[Download,'인쇄·스캔 프로그램','PC에 맞는 드라이버 찾기'],[BookOpen,'사용 설명서','복합기 사용법과 스캔 설정']].map(([Icon,title,sub])=><a key={title} href={samsung} target="_blank" rel="noreferrer"><Icon/><div><strong>{title}</strong><span>{sub}</span></div><em>삼성전자</em></a>)}</div></section>
  <section id="faq"><h2>자주 묻는 질문</h2>{faq.map(([q,a])=><details key={q}><summary>{q}<ChevronDown/></summary><p>{a}</p></details>)}</section>
  </main>
