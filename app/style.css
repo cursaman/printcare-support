@@ -94,6 +94,8 @@ section{margin:34px 0}h2{font-size:22px;margin-bottom:16px}.grid,.files{gap:10px
 .models h1{font-size:clamp(30px,4vw,46px)}
 .models section{margin:38px 0}
 .models a,.color{color:#174eda}
+.models .guideLink{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:12px 16px;border:1px solid #b7cef5;border-radius:12px;font-size:16px;font-weight:650;text-decoration:none}
+.models .guideLink:hover{background:#edf4ff}
 .filterBox,.empty{background:#f3f7ff;padding:24px;border-radius:18px}
 .filters{gap:8px}
 .filters+.filters{margin-top:12px}

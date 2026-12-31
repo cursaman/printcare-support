@@ -1,5 +1,5 @@
 import Compare from './Compare'
-import {Printer} from 'lucide-react'
+import {Printer,FileText} from 'lucide-react'
 
 export const metadata = {title:'삼성 레이저 복합기 7종 비교 | 프린트케어'}
 
@@ -14,6 +14,9 @@ export default function Page(){
         <span className="badge">흑백 2종 · 컬러 5종</span>
         <h1>삼성 레이저 복합기 비교</h1>
         <p>주로 쓰는 종이와 인쇄할 문서의 색상을 먼저 골라 보세요. A3는 A4 두 장을 나란히 놓은 크기입니다.</p>
+        <a className="guideLink" href="/samsung-lineup.pdf" target="_blank" rel="noopener noreferrer">
+          <FileText size={21} aria-hidden="true"/>비교 안내서 원본 열기 (PDF · 2쪽)
+        </a>
       </section>
       <Compare/>
       <section>
