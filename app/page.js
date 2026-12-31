@@ -80,7 +80,7 @@ export default function Home(){
  }
  return <>
  <header><div className="wrap bar">
- <a href="#" className="logo"><i><Printer/></i>프린트케어</a>
+ <a href="#" className="logo"><i><Printer/></i>베스트시스템</a>
  <nav><a href="/setup">납품 후 설정</a><a href="#learn">사용법</a><a href="/compare">복합기 비교</a><a href="#help">문제 해결</a><a href="#files">다운로드</a></nav>
  <button className="agent" onClick={()=>show(5)}><Headset/>상담원용</button>
  </div></header>

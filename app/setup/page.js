@@ -8,7 +8,7 @@ export const metadata={title:'SL-X5230NR 납품 후 설정 | 프린트케어'}
 export default function Setup(){
   return <>
     <header><div className="wrap bar">
-      <a href="/" className="logo"><i><Printer/></i>프린트케어</a>
+      <a href="/" className="logo"><i><Printer/></i>베스트시스템</a>
       <a className="agent" href="/#remote">원격지원</a>
     </div></header>
     <main className="wrap setup">

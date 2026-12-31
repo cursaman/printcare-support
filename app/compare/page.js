@@ -7,7 +7,7 @@ export const metadata = {title:'삼성 레이저 복합기 7종 비교 | 프린�
 export default function Page(){
   return <>
     <header><div className="wrap bar">
-      <a className="logo" href="/"><i><Printer/></i>프린트케어</a>
+      <a className="logo" href="/"><i><Printer/></i>베스트시스템</a>
       <a className="agent" href="/#remote">원격지원</a>
     </div></header>
     <main className="wrap models">
